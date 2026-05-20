@@ -1,0 +1,2 @@
+# servidor
+os guri aham
